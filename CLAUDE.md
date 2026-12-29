@@ -16,3 +16,8 @@ Como tornar a Visão Diária legível e rápida de operar em notebook, preservan
 6. Liste até cinco problemas por impacto e sugira testes sintéticos. Identifique hipóteses e limitações.
 
 Nesta etapa entregue especificações. Não escreva código, não instale nada, não altere o repositório e não publique. Aguarde avaliação da direção visual.
+
+
+## Retomada · consistência da Visão Diária
+
+Leia [os casos C01 a C08](testing/consistencia.md). Na revisão visual, diferencie produto completo de posição informada. Mostre como ficam o filtro pendente, a troca de revisão e o bloqueio de download. Separe proposta, simulação e teste real.
