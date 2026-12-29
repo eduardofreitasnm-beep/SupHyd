@@ -1,6 +1,6 @@
-# Retomada da revisão · 0.2.0
+# Retomada da revisão · 0.3.0
 
-Leia [segurança](SECURITY.md) e [rotas](AGENTS.md). A primeira direção visual foi incorporada. Mantenha o Livro e o tema claro como ponto de partida. O protótipo fica separado.
+Para retomar, selecione apenas uma etapa conforme [GUIA.md](GUIA.md). Leia [segurança](SECURITY.md) e [rotas](AGENTS.md). A primeira direção visual foi incorporada. Mantenha o Livro e o tema claro como ponto de partida. O protótipo fica separado.
 
 1. Confira [consistência](architecture/consistencia.md) e [valores](architecture/valores.md) com o exemplo misto. Compare grupo incompleto com grupo sem resultado.
 2. Simule no papel T16–T24 de [aceite](testing/aceite.md). Examine especialmente a troca A → B → A e a revisão que expira no meio de uma exportação.

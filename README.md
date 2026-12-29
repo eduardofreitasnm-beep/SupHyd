@@ -1,4 +1,4 @@
-# SupHyd · 0.2.1
+# SupHyd · 0.3.0
 
 **Primeiro uso no VS Code**
 
@@ -8,7 +8,7 @@
 
 > Leia o arquivo LEIA-ME-IA.md do SupHyd local. Siga o primeiro contato em modo somente leitura e confirme a versão e os arquivos lidos.
 
-Espere a confirmação de **0.2.1**, LEIA-ME-IA.md, SECURITY.md e AGENTS.md. Depois experimente **SupHyd: valores — simule o exemplo fictício de cobertura**. Confira a resposta no [catálogo de comandos](prompts/atalhos.md).
+Espere a confirmação de **0.3.0**, LEIA-ME-IA.md, SECURITY.md e AGENTS.md. Depois experimente **SupHyd: valores — simule o exemplo fictício de cobertura**. Confira a resposta no [catálogo de comandos](prompts/atalhos.md).
 
 [Início para a IA](LEIA-ME-IA.md) · [Segurança](SECURITY.md) · [Rotas](AGENTS.md) · [Histórico](CHANGELOG.md)
 
@@ -28,6 +28,12 @@ Guia em português para projetar e revisar aplicativos desktop de alta densidade
 | Diagnosticar espera | [Desempenho](skills/performance/SKILL.md) |
 | Revisar uma entrega | [Validação](testing/aceite.md) · [Contribuição](CONTRIBUTING.md) |
 | Trabalhar com pedidos curtos | [Prompts](prompts/atalhos.md) |
+
+## 27 skills para leitura seletiva
+
+[Índice de comandos](AGENTS.md) · [Guia de implementação e retomada](GUIA.md)
+
+Guias originais em Markdown para uso manual. A versão do kit não comprova homologação no projeto de destino. A seleção depende da capacidade de leitura do assistente.
 
 ## Referências do kit
 

@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.3.0
+
+23 novas skills documentais, total de 27. Índice com aliases anteriores, guia por etapas e resumo manual de retomada. Sem execução automática.
+
 ## 0.2.1
 
 Entrada local única, rotas para os quatro guias, comandos de conversa, exercício de conferência e distinção entre análise e implementação autorizada. Nenhum instalador.

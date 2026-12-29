@@ -31,3 +31,35 @@ Conferência esperada do exemplo fictício: 2 de 4 grupos completos, 1 parcial, 
 > SupHyd: implementar — no projeto de destino, altere apenas [componente] para [objetivo]. Preserve [invariantes]. Valide com [teste sintético autorizado]. Informe arquivos alterados, resultado e reversão. Não publique.
 
 Substitua os campos antes de enviar. Para retomar depois, informe o objetivo, a etapa concluída e o próximo critério de aceite dentro do mesmo ambiente autorizado.
+
+## Biblioteca completa
+
+Use qualquer nome do [índice](../AGENTS.md) depois de “SupHyd:”. Consulte o [guia](../GUIA.md) para escolher uma etapa por vez.
+
+- SupHyd: desempenho — investigue a espera em modo leitura. Escolha a próxima skill pela evidência.
+- SupHyd: pausar — devolva o resumo local de retomada.
+- SupHyd: retomar — confira o resumo abaixo e continue pela próxima etapa autorizada.
+
+- SupHyd: sqlite — otimizar consultas sqlite. Comece em leitura.
+- SupHyd: python — separar responsabilidades em python. Comece em leitura.
+- SupHyd: concorrencia — evitar travamentos e respostas tardias. Comece em leitura.
+- SupHyd: smb — revisar filas por arquivos compartilhados. Comece em leitura.
+- SupHyd: memoria — investigar crescimento de memória. Comece em leitura.
+- SupHyd: cache — validar cache e pré-aquecimento. Comece em leitura.
+- SupHyd: debug — investigar defeitos reproduzíveis. Comece em leitura.
+- SupHyd: refatorar — refatorar sem alterar comportamento. Comece em leitura.
+- SupHyd: financeiro — conciliar valores e coberturas. Comece em leitura.
+- SupHyd: contexto — reduzir leituras e retomar trabalho. Comece em leitura.
+- SupHyd: auditoria — auditar experiência de uso. Comece em leitura.
+- SupHyd: grade — validar tabelas grandes. Comece em leitura.
+- SupHyd: graficos — escolher gráficos e validar séries. Comece em leitura.
+- SupHyd: excel — conferir exportação para planilhas. Comece em leitura.
+- SupHyd: empacotar — planejar distribuição windows com pyinstaller. Comece em leitura.
+- SupHyd: versoes — preparar versão e reversão. Comece em leitura.
+- SupHyd: revisao — revisar alterações de código. Comece em leitura.
+- SupHyd: metricas — medir latência e gargalos. Comece em leitura.
+- SupHyd: documentar — manter documentação técnica. Comece em leitura.
+- SupHyd: criar-skill — projetar ou atualizar uma skill. Comece em leitura.
+- SupHyd: movimento — especificar transições funcionais. Comece em leitura.
+- SupHyd: especificar — converter desenho ou requisito em plano. Comece em leitura.
+- SupHyd: seguranca — revisar limites de dados e permissões. Comece em leitura.
