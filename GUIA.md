@@ -1,5 +1,7 @@
 # Como usar as skills por etapas
 
+**Arquitetura ou novo visual:** consulte o [plano de evolução](architecture/plano.md) antes de escolher a primeira etapa. Não abra todas as skills do plano.
+
 ## 1. Selecionar
 
 O índice é um mapa de arquivos. Não abra todas as skills. Leia uma por etapa e, em geral, até duas referências específicas. Se a tarefa exigir mais, divida o trabalho pelo próximo resultado verificável. O limite orienta economia de contexto e não dispensa regras de segurança. Para localizar um caso de teste, prefira a seção indicada.

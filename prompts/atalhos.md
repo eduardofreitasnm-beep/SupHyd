@@ -63,3 +63,7 @@ Use qualquer nome do [índice](../AGENTS.md) depois de “SupHyd:”. Consulte o
 - SupHyd: movimento — especificar transições funcionais. Comece em leitura.
 - SupHyd: especificar — converter desenho ou requisito em plano. Comece em leitura.
 - SupHyd: seguranca — revisar limites de dados e permissões. Comece em leitura.
+
+## Primeira avaliação de arquitetura
+
+> SupHyd: arquitetura — leia architecture/plano.md. Em leitura, mapeie uma consulta lenta de ponta a ponta, identifique a tecnologia atual e compare com a direção Python, SQLite e Qt Widgets. Indique a próxima skill, uma hipótese testável e como preservar o comportamento existente. Não altere arquivos.

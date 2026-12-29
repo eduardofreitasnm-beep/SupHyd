@@ -1,4 +1,4 @@
-# SupHyd 0.3.0 · Início para a IA
+# SupHyd 0.3.1 · Início para a IA
 
 Este é o ponto de entrada da cópia local. Resolva todos os caminhos a partir da pasta deste arquivo, mesmo se ela se chamar SupHyd-main. Use leitura de arquivos local. Não procure o repositório na internet.
 

@@ -1,4 +1,4 @@
-# Retomada da revisão · 0.3.0
+# Retomada da revisão · 0.3.1
 
 Para retomar, selecione apenas uma etapa conforme [GUIA.md](GUIA.md). Leia [segurança](SECURITY.md) e [rotas](AGENTS.md). A primeira direção visual foi incorporada. Mantenha o Livro e o tema claro como ponto de partida. O protótipo fica separado.
 

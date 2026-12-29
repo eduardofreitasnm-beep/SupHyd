@@ -8,4 +8,4 @@ Ao receber uma resposta, confira se ela ainda corresponde ao pedido ativo. Troqu
 
 Comece com uma única tabela em Qt Widgets. Compare uma variante com QML em um componente isolado somente se uma interação relevante justificar o custo. Mantenha constantes dados, ações, resolução e critérios de aceite. Registre abertura, memória, fluidez, teclado e comportamento sem aceleração gráfica. Se a variante não demonstrar vantagem, preserve a versão simples.
 
-O exercício não exige servidor, conexão de rede, instalação ou alteração de um aplicativo existente. O kit não escolhe framework por antecipação.
+O exercício não exige servidor, conexão de rede, instalação ou alteração de um aplicativo existente. Para o perfil Windows com Python, siga o [plano de evolução](plano.md). A escolha para produção depende da homologação.

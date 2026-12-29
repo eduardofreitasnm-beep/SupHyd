@@ -1,6 +1,8 @@
-# SupHyd 0.3.0 · Índice de leitura seletiva
+# SupHyd 0.3.1 · Índice de leitura seletiva
 
 No início da conversa siga [LEIA-ME-IA.md](LEIA-ME-IA.md) e [SECURITY.md](SECURITY.md) uma vez. Não siga todos os links. Para iniciar sem tarefa, pare aqui. Para uma tarefa, leia o [guia por etapas](GUIA.md) e somente a skill escolhida. Caminhos relativos à raiz do kit.
+
+**Arquitetura ou novo visual:** consulte o [plano de evolução](architecture/plano.md) antes de escolher a primeira etapa. Não abra todas as skills do plano.
 
 | Comando | Objetivo |
 |---|---|
@@ -35,6 +37,6 @@ No início da conversa siga [LEIA-ME-IA.md](LEIA-ME-IA.md) e [SECURITY.md](SECUR
 ## Compatibilidade com pedidos antigos
 
 - ajuda → [atalhos](prompts/atalhos.md). visual, tabela e controles → design. qt → qt-widgets. desempenho → performance.
-- testar → testing. valores → financeiro. dados → [consistência](architecture/consistencia.md) e testing. diagnóstico → python. planejar → especificar.
+- testar → testing. valores → financeiro. dados → [consistência](architecture/consistencia.md) e testing. arquitetura ou diagnóstico → plano de evolução e depois uma skill. planejar → especificar.
 - implementar indica o modo da tarefa, não uma skill. Exige pedido de mudança e permissão no destino. Retomar e pausar seguem GUIA.md.
 - Pedidos em português natural também valem. Em caso de conflito, respeite o ambiente e a segurança, depois o contrato de dados, o comportamento e a aparência. Nunca deduza regra financeira de uma imagem.

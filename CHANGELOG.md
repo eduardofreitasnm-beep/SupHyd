@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.3.1
+
+Plano de arquitetura Windows, escolhas tecnológicas, ordem de diagnóstico e roteiros de Python e SQLite. Novo pedido “arquitetura”.
+
 ## 0.3.0
 
 23 novas skills documentais, total de 27. Índice com aliases anteriores, guia por etapas e resumo manual de retomada. Sem execução automática.
