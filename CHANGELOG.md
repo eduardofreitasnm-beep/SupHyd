@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.2.1
+
+Entrada local única, rotas para os quatro guias, comandos de conversa, exercício de conferência e distinção entre análise e implementação autorizada. Nenhum instalador.
+
 ## 0.2.0
 
 Direção Livro, temas e especificações Qt Widgets. Quatro guias de trabalho, fluxo de revisão e 24 casos de aceite. Separação entre filtro editado e aplicado, revisão expirada e cobertura parcial. Validação Windows pendente.

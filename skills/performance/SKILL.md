@@ -3,6 +3,9 @@ name: desktop-performance-review
 description: Planejar medições reproduzíveis de latência e consistência com entradas fictícias.
 ---
 
+> Uso local pelo SupHyd. Em modo de leitura, descreva as etapas sem executar testes ou alterar arquivos. Registre o que não pôde verificar.
+
+
 # Diagnóstico de espera
 
 Use ao comparar duas estratégias de processamento. Não atribua ganho de desempenho a uma alteração estética.

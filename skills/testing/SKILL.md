@@ -2,6 +2,9 @@
 name: testing
 description: Conferir interface desktop com tabela, carga em segundo plano e filtros. Use antes de entregar ou ao investigar defeito de tela.
 ---
+
+> Uso local pelo SupHyd. Em modo de leitura, descreva as etapas sem executar testes ou alterar arquivos. Registre o que não pôde verificar.
+
 # Testar
 
 **Leia** `testing/aceite.md` e só os casos ligados ao que mudou.

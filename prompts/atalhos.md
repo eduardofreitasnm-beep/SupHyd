@@ -1,19 +1,33 @@
-# Pedidos para copiar
+# Comandos para copiar no chat do editor
 
-Leia AGENTS.md e SECURITY.md antes de cada tarefa. As frases abaixo funcionam como instruções manuais, sem plugins.
+Use um pedido por vez. O prefixo SupHyd ajuda a reconhecer a tarefa. Estes atalhos não dependem de extensão nem de comandos com barra.
 
-- **Visual** — Leia CLAUDE.md. Revise a Visão Diária preservando o trabalho anterior. Mostre as cinco decisões mais importantes.
-- **Tabela** — Compare components/tabela.md com prototypes/visao-diaria.md. Simule no papel a ordenação, a cópia e a troca de data.
-- **Desempenho** — Use skills/performance/SKILL.md para propor uma comparação de carga fria e repetida sem inventar medições.
-- **Arquitetura** — Use architecture/desktop.md para indicar o menor experimento que justifique QML.
-- **Aceite** — Leia testing/aceite.md. Separe o que pode ser avaliado no desenho do que depende de execução.
+## Iniciar uma conversa
 
-## Revisão por componente
+> Leia LEIA-ME-IA.md na pasta local do SupHyd e siga o primeiro contato. Só leitura. Confirme a versão e quais arquivos conseguiu abrir.
 
-- **Modernizar** — Use skills/design. Modernize esta tela. Preserve funções e textos. Mostre três estruturas e escolha uma. (direcao, fundamentos)
-- **Tabela** — Use skills/design. Especifique esta tabela como Livro. (livro, tabela, fundamentos)
-- **Implementar** — Use skills/qt-widgets. Implemente o componente X sem mudar o contrato de dados. (qt-widgets, componente X, tokens)
-- **Movimento** — Revise só o movimento. Retire antes de acrescentar. (movimento)
-- **Auditar** — Use skills/design, modo revisão. Dez linhas, por impacto. (fundamentos, aceite)
-- **Estados** — Liste os estados que faltam nesta tela e escreva os textos. (fundamentos)
-- **Refatorar** — Use skills/qt-widgets. Separe consulta e pintura. Comportamento idêntico, provado por teste antes e depois. (qt-widgets, desktop)
+## Primeiro exercício sem abrir o projeto
+
+> SupHyd: valores — simule no papel o exemplo de architecture/valores.md. Informe cobertura por grupo e item, subtotal permitido e comportamento sem permissão. Não execute nada.
+
+Conferência esperada do exemplo fictício: 2 de 4 grupos completos, 1 parcial, 1 ausente e 3 de 5 itens informados. Subtotal 170 apenas se autorizado. Sem permissão, ocultar o agregado numérico inclusive na exportação.
+
+## Aplicar ao trabalho
+
+- **SupHyd: ajuda** — resuma os comandos e os limites da sessão.
+- **SupHyd: diagnóstico** — mapeie no escopo local autorizado a separação entre tela, consulta e apresentação. Separe fatos e dúvidas. Não altere arquivos.
+- **SupHyd: planejar** — divida a melhoria da tabela em etapas reversíveis com um teste por etapa.
+- **SupHyd: visual** — avalie a hierarquia da tela fictícia em prototypes/visao-diaria.md e priorize três melhorias.
+- **SupHyd: tabela** — especifique foco, marcação, ordenação e cópia para grupos expansíveis.
+- **SupHyd: controles** — descreva os estados do botão de exportação durante uma consulta.
+- **SupHyd: movimento** — revise transições curtas e a alternativa sem movimento.
+- **SupHyd: qt** — planeje a construção da tabela já especificada. Liste dependências e riscos sem instalar nada.
+- **SupHyd: desempenho** — separe espera, leitura, transformação e pintura. Proponha medições sintéticas com cache frio e quente.
+- **SupHyd: dados** — revise o que acontece se a versão dos dados mudar durante a exportação.
+- **SupHyd: testar** — simule T23 no papel e indique qual resposta deve ser descartada.
+
+## Quando a alteração já estiver autorizada
+
+> SupHyd: implementar — no projeto de destino, altere apenas [componente] para [objetivo]. Preserve [invariantes]. Valide com [teste sintético autorizado]. Informe arquivos alterados, resultado e reversão. Não publique.
+
+Substitua os campos antes de enviar. Para retomar depois, informe o objetivo, a etapa concluída e o próximo critério de aceite dentro do mesmo ambiente autorizado.

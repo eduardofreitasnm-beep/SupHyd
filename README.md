@@ -1,4 +1,18 @@
-# SupHyd · 0.2.0
+# SupHyd · 0.2.1
+
+**Primeiro uso no VS Code**
+
+1. Extraia o ZIP em uma pasta separada do aplicativo. Mantenha a estrutura de pastas. Não substitua o AGENTS.md do projeto.
+2. Disponibilize a pasta extraída ao assistente do editor como referência local, conforme as permissões do ambiente. Se a IA não enxergar a pasta, anexe os arquivos de início, segurança e roteamento pelo próprio editor.
+3. Cole no chat:
+
+> Leia o arquivo LEIA-ME-IA.md do SupHyd local. Siga o primeiro contato em modo somente leitura e confirme a versão e os arquivos lidos.
+
+Espere a confirmação de **0.2.1**, LEIA-ME-IA.md, SECURITY.md e AGENTS.md. Depois experimente **SupHyd: valores — simule o exemplo fictício de cobertura**. Confira a resposta no [catálogo de comandos](prompts/atalhos.md).
+
+[Início para a IA](LEIA-ME-IA.md) · [Segurança](SECURITY.md) · [Rotas](AGENTS.md) · [Histórico](CHANGELOG.md)
+
+Em outra conversa, repita a leitura inicial. Ao atualizar, extraia a nova cópia separadamente e aponte o assistente para uma única versão. O briefing CLAUDE.md é exclusivo da revisão visual.
 
 Guia em português para projetar e revisar aplicativos desktop de alta densidade de informação. A primeira rodada usa uma tela fictícia de consulta diária. A entrega é documental. Não há instalação, execução automática, dependências ou integração com serviços.
 
@@ -15,7 +29,7 @@ Guia em português para projetar e revisar aplicativos desktop de alta densidade
 | Revisar uma entrega | [Validação](testing/aceite.md) · [Contribuição](CONTRIBUTING.md) |
 | Trabalhar com pedidos curtos | [Prompts](prompts/atalhos.md) |
 
-## Guia da versão 0.2.0
+## Referências do kit
 
 Comece pela [direção Livro](design-system/direcao.md), com tema claro inicial. Consulte [fundamentos](design-system/fundamentos.md), [movimento](design-system/movimento.md), [controles](components/controles.md) e [tabela agrupada](components/livro.md) conforme a tarefa.
 

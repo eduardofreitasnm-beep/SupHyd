@@ -3,9 +3,12 @@ name: qt-widgets
 description: Implementar em PySide6 e Qt Widgets uma tela já desenhada, ou corrigir pintura, teclado, seleção, carregamento sob demanda e troca de tema.
 ---
 
+> Uso local pelo SupHyd. Em modo de leitura, descreva as etapas sem executar testes ou alterar arquivos. Registre o que não pôde verificar.
+
+
 # Implementar em Qt Widgets
 
-Exige desenho definido. Sem ele, comece por `skills/design`.
+Exige desenho definido. Sem ele, comece por `skills/design/SKILL.md`.
 
 **Leia sempre** `architecture/qt-widgets.md`. **Leia o componente** que vai implementar.
 

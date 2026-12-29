@@ -3,11 +3,14 @@ name: desktop-design
 description: Desenhar ou revisar a tela de um aplicativo desktop de dados densos. Use para modernizar uma tela, criar uma página, auditar consistência visual ou ajustar hierarquia, cor, estados e movimento.
 ---
 
+> Uso local pelo SupHyd. Em modo de leitura, descreva as etapas sem executar testes ou alterar arquivos. Registre o que não pôde verificar.
+
+
 # Desenhar e revisar telas
 
-Não use para latência (`skills/performance`) nem para escrever o código (`skills/qt-widgets`).
+Não use para latência (`skills/performance/SKILL.md`) nem para escrever o código (`skills/qt-widgets/SKILL.md`).
 
-**Leia sempre** `design-system/direcao.md` e `design-system/fundamentos.md`. **Leia se tocar no assunto** `components/livro.md` ou `tabela.md`, `components/controles.md`, `design-system/movimento.md`.
+**Leia sempre** `design-system/direcao.md` e `design-system/fundamentos.md`. **Leia se tocar no assunto** `components/livro.md` ou `components/tabela.md`, `components/controles.md`, `design-system/movimento.md`.
 
 ## Procedimento
 
