@@ -1,15 +1,22 @@
 # Contrato de interação da tabela
 
+Vale para toda tabela. A variante com grupos está em [livro](livro.md).
+
 | Ação | Comportamento esperado |
 |---|---|
-| Tab e Shift+Tab | Percorrer filtros, aplicar, tabela, paginação e exportar em ordem reversível |
-| Setas e Shift+setas | Mover foco e estender seleção. Manter célula ativa visível |
-| Ctrl+C | Copiar seleção com tabulações e quebras de linha, preservando sinal e casas decimais |
-| Ordenar | Sinalizar direção no cabeçalho, desempatar por chave única e voltar à primeira página |
-| Rolar | Fixar ID e cabeçalho. Não ocultar o foco atrás da coluna fixa |
-| Exportar | Identificar filtros aplicados, versão e total de linhas. Distinguir de copiar seleção |
-| Cancelar espera | Preservar os dados anteriores identificados e ignorar resposta tardia |
+| Tab e Shift+Tab | Percorrer contexto, ações, filtro, tabela em ordem reversível. A tabela é uma parada só |
+| Setas | Mover o foco sem marcar. Shift estende, Espaço marca |
+| Ctrl+C | Copiar as linhas marcadas com cabeçalho, tabulação e hífen no negativo |
+| Ordenar | Seta e texto no cabeçalho, desempate por chave única, recomeço da primeira página |
+| Rolar | Cabeçalho, total e primeira coluna fixos. O foco nunca fica atrás deles |
+| Redimensionar | Arrastar a borda; duplo clique ajusta ao conteúdo. Depois disso, a largura é da pessoa |
+| Exportar | Nomear origem, item, data, revisão, filtro e total de linhas. Inativo enquanto o período está mudando |
+| Cancelar espera | Voltar os campos e os dados ao último resultado válido. Ignorar resposta tardia |
 
-Mantenha separados os filtros editados e os aplicados. Durante a divergência, identifique o período exibido e suspenda a exportação até aplicar ou desfazer a edição. Se a versão deixar de estar disponível, peça uma atualização explícita. A data por si só não identifica uma revisão.
+**Contexto em cascata.** Se um campo define as opções do outro (a base define os itens e as datas), ele vem primeiro, o seguinte fica inativo durante a troca, e o valor anterior some. Ao voltar, a tela lembra a última escolha daquela base.
 
-Teste ainda texto longo, sinal negativo, zero, valor ausente e cópia em planilha com configuração regional compatível.
+**Digitado, pedido e aplicado são três filtros.** O digitado vive no campo. O pedido vive na consulta em andamento. O aplicado vive **dentro do resultado** que está na tela. Páginas, detalhe, cópia e exportação usam só o aplicado. Aplicar sozinho após 250 ms é bom para quem digita, mas não elimina a diferença: enquanto digitado e aplicado divergem, a exportação fica inativa. Voltar ao texto aplicado cancela a espera. Cancelar devolve o texto aplicado ao campo.
+
+**Carregamento.** Página por cursor (última chave lida), não por deslocamento. Toda página carrega a consulta e a revisão do resumo. Veja [consistência](../architecture/consistencia.md).
+
+Teste texto longo, negativo, zero, ausente e cópia em planilha com configuração regional compatível.

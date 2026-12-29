@@ -1,4 +1,4 @@
-# SupHyd · 0.1.0
+# SupHyd · 0.2.0
 
 Guia em português para projetar e revisar aplicativos desktop de alta densidade de informação. A primeira rodada usa uma tela fictícia de consulta diária. A entrega é documental. Não há instalação, execução automática, dependências ou integração com serviços.
 
@@ -15,8 +15,12 @@ Guia em português para projetar e revisar aplicativos desktop de alta densidade
 | Revisar uma entrega | [Validação](testing/aceite.md) · [Contribuição](CONTRIBUTING.md) |
 | Trabalhar com pedidos curtos | [Prompts](prompts/atalhos.md) |
 
-## Escopo da primeira versão
+## Guia da versão 0.2.0
 
-O objetivo é decidir se uma pessoa consegue filtrar, conferir, copiar e exportar dados sem confundir períodos ou resultados. Os valores visuais são hipóteses para a primeira crítica. Ainda não há protótipo executável, medições ou escolha definitiva de tecnologia.
+Comece pela [direção Livro](design-system/direcao.md), com tema claro inicial. Consulte [fundamentos](design-system/fundamentos.md), [movimento](design-system/movimento.md), [controles](components/controles.md) e [tabela agrupada](components/livro.md) conforme a tarefa.
 
-O conteúdo é público. Use apenas exemplos originais e fictícios. Mantenha arquivos, relatórios e instruções específicos de cada organização no ambiente autorizado correspondente.
+- **Engenharia** — [Qt Widgets](architecture/qt-widgets.md) e [guia de implementação](skills/qt-widgets/SKILL.md).
+- **Dados** — [consulta e revisão](architecture/consistencia.md) e [precisão e cobertura](architecture/valores.md).
+- **Qualidade** — [método de revisão](workflows/revisao.md), [testes](skills/testing/SKILL.md) e [24 casos de aceite](testing/aceite.md).
+
+Esta edição descreve comportamentos esperados. A validação no Windows continua pendente. Use somente dados inventados. Nenhum protótipo, instalador, hook ou plugin acompanha o guia.

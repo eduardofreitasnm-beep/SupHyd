@@ -1,17 +1,37 @@
 ---
-name: desktop-design-review
-description: Revisar uma tela de consulta desktop com dados fictícios, teclado e estados assíncronos.
+name: desktop-design
+description: Desenhar ou revisar a tela de um aplicativo desktop de dados densos. Use para modernizar uma tela, criar uma página, auditar consistência visual ou ajustar hierarquia, cor, estados e movimento.
 ---
 
-# Revisão de uma tela
+# Desenhar e revisar telas
 
-Use para direção visual e interação. Para tempos de resposta, consulte o guia de desempenho.
+Não use para latência (`skills/performance`) nem para escrever o código (`skills/qt-widgets`).
 
-1. Defina a tarefa dominante em uma frase. Na consulta diária, localizar uma linha, conferir seu valor e copiar a seleção.
-2. Reserve a maior área útil para a tabela. Posicione contexto e filtros acima dela. Preserve período aplicado e origem fictícia durante a rolagem.
-3. Use design-system/tokens.json como hipótese. Alinhe números à direita com dígitos tabulares. Não dependa de cor para sinalizar erro ou variação.
-4. Descreva a ordem do foco e uma alternativa de teclado para cada ação. Com escala alta, mova ações secundárias para um menu antes de cortar valores.
-5. Defina estados de espera, erro, vazio e dados anteriores. Com movimento reduzido, mantenha a mudança de estado imediata.
-6. Entregue uma tabela com problema, impacto, proposta e teste. Indique o que exige validação visual. Para reverter uma proposta, mantenha os valores anteriores documentados.
+**Leia sempre** `design-system/direcao.md` e `design-system/fundamentos.md`. **Leia se tocar no assunto** `components/livro.md` ou `tabela.md`, `components/controles.md`, `design-system/movimento.md`.
 
-Aceite quando for possível determinar o período exibido e realizar a tarefa sem mouse. Verificação real exige protótipo executável.
+## Procedimento
+
+1. Escreva a tarefa dominante em uma frase e a pergunta que a tela responde primeiro.
+2. Liste o que existe hoje e não pode sumir: campos, ações, avisos, atalhos. Capturas são registro de função, não de aparência.
+3. Conte o que aparece hoje sem rolar, na menor janela usada. Este é o número a superar.
+4. Se for tela nova ou redesenho, esboce três arranjos que diferem na **estrutura**, não na cor. Escolha pela contagem do passo 3 e pelo passo 1. Diga por que os outros perderam.
+5. Aplique tokens e componentes existentes. Precisa de algo novo? Proponha como mudança do sistema, não como exceção da tela.
+6. Preencha os estados: abrindo, atualizando, vazio, erro, sem dado, atrasado, inativo.
+7. Faça uma segunda passada só para retirar: rótulo óbvio, caixa, ícone, cor sem significado.
+8. Confira o aceite e entregue.
+
+## Obrigatório
+
+- Total, item, origem e data visíveis durante a rolagem.
+- Cor nunca sozinha. Texto ≥ 4,5:1 nos dois temas.
+- Toda ação tem caminho por teclado.
+- Trocar de item apaga os valores do anterior.
+- Nada de número cortado.
+
+## Entrega
+
+Em revisão: tabela com problema, impacto, proposta e teste, por ordem de impacto, no máximo dez linhas. Em criação: arranjo escolhido, os descartados com motivo, estados, teclado, e o que ficou não verificado. Diferencie desenhado, simulado e testado.
+
+## Aceite
+
+Alguém responde à pergunta do passo 1 em até cinco segundos. A menor janela preserva ou melhora a densidade anterior. `testing/aceite.md` T04, T07, T08, T10 e T11.
